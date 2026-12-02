@@ -1,0 +1,83 @@
+{
+  "attention_class": "SeparateAttention",
+  "attention_checks": {
+    "shape": true,
+    "row_sums": true,
+    "future_mask": true,
+    "causality": true,
+    "finite_gradients": true,
+    "invalid_width": true
+  },
+  "causal_check": {
+    "unmasked_change": 0.12253469228744507,
+    "repaired_change": 0.0,
+    "tolerance": 1e-05,
+    "passed": true
+  },
+  "fresh_shapes": {
+    "IDs [B,T]": [
+      2,
+      5
+    ],
+    "Embeddings [B,T,D]": [
+      2,
+      5,
+      12
+    ],
+    "Q before head split [B,T,D]": [
+      2,
+      5,
+      12
+    ],
+    "K before head split [B,T,D]": [
+      2,
+      5,
+      12
+    ],
+    "V before head split [B,T,D]": [
+      2,
+      5,
+      12
+    ],
+    "Q after head split [B,H,T,D/H]": [
+      2,
+      3,
+      5,
+      4
+    ],
+    "K after head split [B,H,T,D/H]": [
+      2,
+      3,
+      5,
+      4
+    ],
+    "V after head split [B,H,T,D/H]": [
+      2,
+      3,
+      5,
+      4
+    ],
+    "Weights [B,H,T,T]": [
+      2,
+      3,
+      5,
+      5
+    ],
+    "Block [B,T,D]": [
+      2,
+      5,
+      12
+    ],
+    "Logits [B,T,V]": [
+      2,
+      5,
+      12
+    ]
+  },
+  "versions": {
+    "python": "3.13.5",
+    "torch": "2.15.0+cpu",
+    "numpy": "2.4.1",
+    "matplotlib": "3.10.8"
+  }
+}
